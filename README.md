@@ -1,24 +1,24 @@
+﻿
 
-
-\# 🎲 Lotto Studio
-
-
-
-\### Secure Random Number Generator
+# 🎲 Lotto Studio
 
 
 
-!\[Java](https://img.shields.io/badge/Java-25-orange)
-
-!\[JavaFX](https://img.shields.io/badge/JavaFX-25-blue)
-
-!\[MySQL](https://img.shields.io/badge/MySQL-Database-4479A1)
-
-!\[Status](https://img.shields.io/badge/Status-Completed-success)
+### Secure Random Number Generator
 
 
 
-\## 📖 Project Overview
+![Java](https://img.shields.io/badge/Java-25-orange)
+
+![JavaFX](https://img.shields.io/badge/JavaFX-25-blue)
+
+![MySQL](https://img.shields.io/badge/MySQL-Database-4479A1)
+
+![Status](https://img.shields.io/badge/Status-Completed-success)
+
+
+
+## 📖 Project Overview
 
 
 
@@ -38,7 +38,7 @@ to provide an interactive number generation experience.
 
 
 
-\## 👩‍💻 Developer Information
+## 👩‍💻 Developer Information
 
 
 
@@ -58,33 +58,33 @@ to provide an interactive number generation experience.
 
 
 
-\## ✨ Key Features
+## ✨ Key Features
 
 
 
-\- Modern dark-themed interface with custom JavaFX CSS.
+- Modern dark-themed interface with custom JavaFX CSS.
 
-\- Secure number generation using SecureRandom.
+- Secure number generation using SecureRandom.
 
-\- Unique numbers sorted in ascending order.
+- Unique numbers sorted in ascending order.
 
-\- Input validation within the inclusive range of 0–100.
+- Input validation within the inclusive range of 0–100.
 
-\- Maximum of five successful draws per session.
+- Maximum of five successful draws per session.
 
-\- Session history stored using Hashtable.
+- Session history stored using Hashtable.
 
-\- Background processing using Runnable and Thread.
+- Background processing using Runnable and Thread.
 
-\- Thread-safe UI updates using Platform.runLater().
+- Thread-safe UI updates using Platform.runLater().
 
-\- Persistent MySQL database storage.
+- Persistent MySQL database storage.
 
-\- JDBC PreparedStatement and exception handling.
+- JDBC PreparedStatement and exception handling.
 
 
 
-\## 🛠️ Technologies Used
+## 🛠️ Technologies Used
 
 
 
@@ -112,7 +112,7 @@ to provide an interactive number generation experience.
 
 
 
-\## 📂 Project Structure
+## 📂 Project Structure
 
 
 
@@ -134,41 +134,41 @@ to provide an interactive number generation experience.
 
 | style.css | Custom application styling |
 
-| lotto\_db.sql | Database setup script |
+| lotto_db.sql | Database setup script |
 
 
 
-\## ⚙️ Application Workflow
+## ⚙️ Application Workflow
 
 
 
-1\. The user enters the minimum, maximum and quantity.
+1. The user enters the minimum, maximum and quantity.
 
-2\. The application validates the input.
+2. The application validates the input.
 
-3\. A background thread generates unique random numbers.
+3. A background thread generates unique random numbers.
 
-4\. The generated numbers are sorted in ascending order.
+4. The generated numbers are sorted in ascending order.
 
-5\. JDBC saves the result to MySQL.
+5. JDBC saves the result to MySQL.
 
-6\. The result is stored in a Hashtable.
+6. The result is stored in a Hashtable.
 
-7\. The JavaFX interface displays the result and run history.
+7. The JavaFX interface displays the result and run history.
 
-8\. Further draws are prevented after five successful runs.
-
-
-
-\## 🗄️ Database Design
+8. Further draws are prevented after five successful runs.
 
 
 
-\*\*Database:\*\* lotto\_db
+## 🗄️ Database Design
 
 
 
-\*\*Table:\*\* lotto\_results
+**Database:** lotto_db
+
+
+
+**Table:** lotto_results
 
 
 
@@ -176,17 +176,17 @@ to provide an interactive number generation experience.
 
 |---|---|
 
-| run\_id | INT, Primary Key, Auto Increment |
+| run_id | INT, Primary Key, Auto Increment |
 
-| minimum\_number | INT |
+| minimum_number | INT |
 
-| maximum\_number | INT |
+| maximum_number | INT |
 
 | quantity | INT |
 
-| generated\_numbers | VARCHAR(500) |
+| generated_numbers | VARCHAR(500) |
 
-| created\_at | TIMESTAMP |
+| created_at | TIMESTAMP |
 
 
 
@@ -198,51 +198,51 @@ not the total number of database records.
 
 
 
-\## 🚀 Installation and Setup
+## 🚀 Installation and Setup
 
 
 
-\### Prerequisites
+### Prerequisites
 
 
 
-\- JDK 25
+- JDK 25
 
-\- JavaFX SDK 25
+- JavaFX SDK 25
 
-\- Apache NetBeans
+- Apache NetBeans
 
-\- MySQL Server
+- MySQL Server
 
-\- MySQL Workbench
+- MySQL Workbench
 
-\- MySQL Connector/J 9.7.0
-
-
-
-\### Running the Application
+- MySQL Connector/J 9.7.0
 
 
 
-1\. Clone or download this repository.
+### Running the Application
 
-2\. Open the project in NetBeans.
 
-3\. Configure the JavaFX and MySQL Connector libraries.
 
-4\. Execute `lotto\_db.sql` in MySQL Workbench.
+1. Clone or download this repository.
 
-5\. Create the `LOTTO\_DB\_PASSWORD` environment variable
+2. Open the project in NetBeans.
+
+3. Configure the JavaFX and MySQL Connector libraries.
+
+4. Execute `lotto_db.sql` in MySQL Workbench.
+
+5. Create the `LOTTO_DB_PASSWORD` environment variable
 
 &#x20;  containing your MySQL password.
 
-6\. Restart NetBeans.
+6. Restart NetBeans.
 
-7\. Set `lotto.Launcher` as the main class.
+7. Set `lotto.Launcher` as the main class.
 
-8\. Select Clean and Build.
+8. Select Clean and Build.
 
-9\. Run the application.
+9. Run the application.
 
 
 
@@ -258,7 +258,7 @@ JavaFX may display nonfatal classpath warnings during startup.
 
 
 
-\## 🧪 Input Validation
+## 🧪 Input Validation
 
 
 
@@ -284,7 +284,7 @@ JavaFX may display nonfatal classpath warnings during startup.
 
 
 
-\## 🔐 Security and Reliability
+## 🔐 Security and Reliability
 
 
 
@@ -304,7 +304,7 @@ Only successfully saved draws count toward the session limit.
 
 
 
-\## 🎓 Learning Outcomes
+## 🎓 Learning Outcomes
 
 
 
@@ -312,27 +312,27 @@ This project demonstrates practical knowledge of:
 
 
 
-\- JavaFX application development
+- JavaFX application development
 
-\- Object-oriented programming
+- Object-oriented programming
 
-\- Multithreading and concurrency
+- Multithreading and concurrency
 
-\- Java collections and Hashtable
+- Java collections and Hashtable
 
-\- JDBC database integration
+- JDBC database integration
 
-\- Input validation and exception handling
+- Input validation and exception handling
 
-\- Custom CSS interface design
-
-
-
-\---
+- Custom CSS interface design
 
 
 
-\### Developed by Adetoun Janet Adewusi
+---
+
+
+
+### Developed by Adetoun Janet Adewusi
 
 
 
@@ -340,7 +340,8 @@ Centennial College | COMP228
 
 
 
-\[GitHub Profile](https://github.com/janet1090)
+[GitHub Profile](https://github.com/janet1090)
+
 
 
 
