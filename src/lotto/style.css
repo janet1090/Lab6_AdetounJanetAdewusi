@@ -1,0 +1,157 @@
+
+/* =========================================
+   LOTTO STUDIO
+   Developed by Adetoun Janet Adewusi
+   COMP228 - Lab 6
+   ========================================= */
+
+/* Main application background */
+
+.root {
+    -fx-background-color: #101729;
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 14px;
+}
+
+/* General labels */
+
+.label {
+    -fx-text-fill: #e2e8f0;
+    -fx-font-weight: bold;
+}
+
+/* Application heading */
+
+#title-label {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 32px;
+    -fx-font-weight: bold;
+}
+
+/* Application subtitle */
+
+#subtitle-label {
+    -fx-text-fill: #a99bff;
+    -fx-font-size: 13px;
+    -fx-font-weight: normal;
+}
+
+/* Input fields */
+
+.text-field {
+    -fx-background-color: #202b43;
+    -fx-text-fill: #ffffff;
+    -fx-prompt-text-fill: #8995af;
+    -fx-background-radius: 8px;
+    -fx-border-color: #39455e;
+    -fx-border-radius: 8px;
+    -fx-padding: 10px;
+    -fx-font-size: 14px;
+}
+
+.text-field:focused {
+    -fx-border-color: #8b7cf6;
+    -fx-background-color: #26334d;
+}
+
+/* Generate button */
+
+.button {
+    -fx-background-color: linear-gradient(
+        to right, #6366f1, #9333ea
+    );
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 10px;
+    -fx-padding: 12px 24px;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: linear-gradient(
+        to right, #818cf8, #a855f7
+    );
+}
+
+.button:pressed {
+    -fx-background-color: #5b21b6;
+}
+
+.button:disabled {
+    -fx-opacity: 0.5;
+}
+
+/* Latest generated numbers */
+
+#result-label {
+    -fx-text-fill: #f5ce75;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-padding: 8px 0px;
+}
+
+/* Run history */
+
+.text-area {
+    -fx-control-inner-background: #1a243a;
+    -fx-background-color: #1a243a;
+    -fx-text-fill: #f5ce75;
+    -fx-border-color: #39455e;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+    -fx-font-family: "Consolas";
+    -fx-font-size: 14px;
+    -fx-highlight-fill: #7460ed;
+    -fx-highlight-text-fill: #ffffff;
+}
+
+.text-area .content {
+    -fx-background-color: #1a243a;
+    -fx-background-radius: 10px;
+}
+
+.text-area:focused {
+    -fx-border-color: #8b7cf6;
+}
+
+/* History scrollbar */
+
+.scroll-bar {
+    -fx-background-color: #1a243a;
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: #46536e;
+    -fx-background-radius: 8px;
+}
+
+.scroll-bar .increment-button,
+.scroll-bar .decrement-button {
+    -fx-background-color: transparent;
+}
+
+/* Completed runs */
+
+#count-label {
+    -fx-text-fill: #a99bff;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+/* Application status */
+
+#status-label {
+    -fx-text-fill: #70dbad;
+    -fx-font-size: 13px;
+    -fx-font-weight: normal;
+}
+
+/* Developer credits */
+
+#footer-label {
+    -fx-text-fill: #8995af;
+    -fx-font-size: 11px;
+    -fx-font-weight: normal;
+    -fx-padding: 10px 0px;
+}
